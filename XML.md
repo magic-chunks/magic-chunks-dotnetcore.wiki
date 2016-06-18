@@ -1,4 +1,4 @@
-**Magic Chunks** allow you to transform XML files.
+**Magic Chunks** allow you to transform [XML](https://wikipedia.org/wiki/XML) files.
 
 ```xml
 <configuration>
