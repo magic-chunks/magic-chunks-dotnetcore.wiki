@@ -11,4 +11,5 @@
   - [[Powershell|Powershell]]
   - [[PSake|PSake]]
   - [[Visual Studio Team System extension|Visual-Studio-Team-System-extension]]
+  - [[.NET projects|.NET-projects]]
 - [[Contribution guidelines|Contribution-guidelines]]
