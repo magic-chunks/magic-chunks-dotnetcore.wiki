@@ -4,16 +4,16 @@ The problem here is modern frameworks now using not only XML, but also JSON and 
 
 **Magic Chunks** is a library that wants to fill this gap. It allows you to transform different types of configuration files including XML, JSON and YAML.
 
-- [[How it works|how-it-works]]
-- [[Getting started|getting-started]]
-- Document types
-  - XML
-  - JSON
-  - YAML
-- Integration into your build system
-  - MSBuild
-  - Cake
-  - Powershell
-  - PSake
-  - Visual Studio Team System extension
-- Contribution guidelines
+- [[How it works|How-it-works]]
+- [[Getting started|Getting-started]]
+- [[Document types|Document-types]]
+  - [[XML|Xml]]
+  - [[JSON|Json]]
+  - [[YAML|Yaml]]
+- [[Integration into your build system|Integration-into-your-build-system]]
+  - [[MSBuild|MSBuild]]
+  - [[Cake|Cake]]
+  - [[Powershell|Powershell]]
+  - [[PSake||PSake]]
+  - [[Visual Studio Team System extension|Visual-Studio-Team-System-extension]]
+- [[Contribution guidelines|Contribution-guidelines]]
