@@ -6,7 +6,7 @@ Steps to install
 
 **Step 2:** In your build or release definition add new build step.
 
-![Add new build ste](https://raw.githubusercontent.com/wiki/sergeyzwezdin/magic-chunks/images/vsts-1.png)
+![Add new build step](https://raw.githubusercontent.com/wiki/sergeyzwezdin/magic-chunks/images/vsts-1.png)
 
 **Step 3:** Select "Config transformation" under "Utility" group and click "Add".
 
