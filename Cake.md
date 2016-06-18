@@ -13,10 +13,11 @@ Once you do this Cake will download Magic Chunks library from Nuget during your 
 Task("Default")
     .Does(() => {
 
-        TransformConfig(@"Web.config", "Web.transformed.1.config", new TransformationCollection {
+        TransformConfig(@"Web.config", "Web.transformed.1.config",
+          new TransformationCollection {
             { "configuration/system.web/authentication/@mode", "Forms" },
             { "configuration/system.web/httpRuntime", "125" }
-        });
+          });
 
     });
 ```
