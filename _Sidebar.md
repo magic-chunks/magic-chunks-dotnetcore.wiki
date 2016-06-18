@@ -1,3 +1,4 @@
+[[Home|Home]]
 - [[How it works|How-it-works]]
 - [[Getting started|Getting-started]]
 - [[Document types|Document-types]]
