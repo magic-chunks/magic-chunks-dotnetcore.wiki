@@ -1,5 +1,6 @@
-Powershell is a very popular, flexible and easy to use scripting tool based on .NET. Magic Chunks have integrated Powershell aliases to use it inside your Powershell scripts.
-To use it download latest release manually or get it directly from Nuget.
+Powershell is a very popular, flexible and easy to use scripting tool based on .NET.
+
+**Magic Chunks** have integrated Powershell aliases to use it inside your Powershell scripts. To use it download [latest release](https://github.com/sergeyzwezdin/magic-chunks/releases) manually or get it directly from [Nuget](https://www.nuget.org/packages/MagicChunks/).
 
 Steps to setup config transformations at Powershell scripts:
 
