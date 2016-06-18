@@ -1,5 +1,3 @@
-XML is one of the most popular format for configuration files.
-
 **Magic Chunks** allow you to transform XML files.
 
 ```xml
