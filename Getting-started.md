@@ -15,3 +15,10 @@ Format-MagicChunks -path C:\sources\project1\appsettings.json -transformations @
 That's all you need to transform your files.
 
 The code will vary for different types of build systems, but you will always should provide path to configuration file and key-value collection with transformation items.
+
+To transform config files you can use any approach you like:
+ - [[MSBuild|MSBuild]]
+ - [[Cake|Cake]]
+ - [[Powershell|Powershell]]
+ - [[PSake|PSake]]
+ - [[VSTS extension|Visual-Studio-Team-System-extension]]
