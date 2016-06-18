@@ -1,6 +1,6 @@
 Available options to use Magic Chunks in your build process:
-* MSBuild
-* Cake
-* Powershell
-* PSake
-* Visual Studio Team System extension
+* [[MSBuild|MSBuild]]
+* [[Cake|Cake]]
+* [[Powershell|Powershell]]
+* [[PSake||PSake]]
+* [[Visual Studio Team System extension|Visual-Studio-Team-System-extension]]
