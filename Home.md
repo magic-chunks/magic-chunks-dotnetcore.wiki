@@ -4,7 +4,7 @@ The problem here is modern frameworks now using not only XML, but also JSON and 
 
 **Magic Chunks** is a library that wants to fill this gap. It allows you to transform different types of configuration files including XML, JSON and YAML.
 
-- How it works
+- [[How it works|How-it-works]]
 - Getting started
 - Document types
   - XML
