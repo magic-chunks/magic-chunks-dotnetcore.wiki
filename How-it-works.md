@@ -1,4 +1,4 @@
-The main idea of Magic Chunks is to represent all config transformations as a key-value collection.
+The main idea of **Magic Chunks** is to represent all config transformations as a key-value collection.
 
 The key contains path at source file which should be modified. And the value contains data for this path in modified file.
 
