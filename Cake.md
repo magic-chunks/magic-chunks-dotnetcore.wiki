@@ -1,4 +1,4 @@
-[Cake (C# Make)](http://cakebuild.net/) is a cross platform build automation system with a C# DSL. Magic Chunks have integrated Cake aliases to use it inside your Cake scripts.
+[Cake (C# Make)](http://cakebuild.net/) is a cross platform build automation system with a C# DSL. **Magic Chunks** have integrated Cake aliases to use it inside your Cake scripts.
 
 Steps to setup config transformations at Cake scripts:
 
