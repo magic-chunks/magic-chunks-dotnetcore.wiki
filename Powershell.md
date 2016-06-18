@@ -10,9 +10,10 @@ Import-Module ".\MagicChunks.psm1";
 
 **Step 2:** Add `Format-MagicChunks` command call to your Powershell script:
 ```powershell
-Format-MagicChunks -path "$PSScriptRoot\Web.config" -target "$PSScriptRoot\Web.transformed.1.config" -transformations @{
-    "configuration/system.web/authentication/@mode" = "Forms";
-    "configuration/system.web/httpRuntime" = "125";
+Format-MagicChunks -path "$PSScriptRoot\Web.config" `
+    -target "$PSScriptRoot\Web.transformed.1.config" -transformations @{
+       "configuration/system.web/authentication/@mode" = "Forms";
+       "configuration/system.web/httpRuntime" = "125";
 }
 ```
 
