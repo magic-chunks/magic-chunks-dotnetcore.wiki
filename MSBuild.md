@@ -1,4 +1,4 @@
-**Magic Chunks** have integrated build task for msbuild projects. To use it download [latest release](https://github.com/sergeyzwezdin/magic-chunks/releases) manually or get it directly from [Nuget](https://www.nuget.org/packages/MagicChunks/).
+**Magic Chunks** have integrated build task for [MSBuild](https://msdn.microsoft.com/en-us/library/dd393574.aspx) projects. To use it download [latest release](https://github.com/sergeyzwezdin/magic-chunks/releases) manually or get it directly from [Nuget](https://www.nuget.org/packages/MagicChunks/).
 
 Steps to setup config transformations at MSBuild project:
 
