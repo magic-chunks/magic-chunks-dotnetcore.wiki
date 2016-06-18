@@ -2,12 +2,12 @@
 
 Steps to setup config transformations at MSBuild project:
 
-1. Import `MagicChunks.targets` into your msbuild file.
+**Step 1:** Import `MagicChunks.targets` into your msbuild file.
 ```xml
 <Import Project="tools\MagicChunks.targets" />
 ```
 
-2. Define transformation collection. For this purpose you have to use `ItemGroup` element. For instance, to define collection named `TransformsXml` you need to write such piece of code:
+**Step 2:** Define transformation collection. For this purpose you have to use `ItemGroup` element. For instance, to define collection named `TransformsXml` you need to write such piece of code:
 ```xml
 <ItemGroup>
     <TransformsXml Include="configuration/system.web/authentication/@mode">
@@ -20,7 +20,7 @@ Steps to setup config transformations at MSBuild project:
   </ItemGroup>
 ```
 
-3. Run `TransformConfig` task:
+**Step 3:** Run `TransformConfig` task:
 ```xml
 <TransformConfig Path="Web.config" Trasformations="@(TransformsXml)" />
 ```
