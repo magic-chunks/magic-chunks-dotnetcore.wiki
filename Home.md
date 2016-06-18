@@ -14,6 +14,6 @@ The problem here is modern frameworks now using not only XML, but also JSON and 
   - [[MSBuild|MSBuild]]
   - [[Cake|Cake]]
   - [[Powershell|Powershell]]
-  - [[PSake||psake]]
+  - [[PSake||Psake]]
   - [[Visual Studio Team System extension|Visual-Studio-Team-System-extension]]
 - [[Contribution guidelines|Contribution-guidelines]]
