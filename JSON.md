@@ -1,4 +1,4 @@
-**Magic Chunks** allow you to transform JSON files.
+**Magic Chunks** allow you to transform [JSON](https://wikipedia.org/wiki/JSON) files.
 
 ```json
 {
