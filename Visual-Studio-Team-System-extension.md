@@ -1,4 +1,4 @@
-**Warning: ** There is some cache issue on VSTS plugin installation. Sometime extension can don't apppear eve in you're installed it. Until it will be fixed at TFS, the best solution is try to re-install extensions. (see [#2](/sergeyzwezdin/magic-chunks/issues/2) for more details)
+**Warning:** There is some cache issue on VSTS plugin installation. Sometime extension can don't apppear eve in you're installed it. Until it will be fixed at TFS, the best solution is try to re-install extensions. (see [#2](/sergeyzwezdin/magic-chunks/issues/2) for more details)
 
 To make life a bit easier there is [Visual Studio Team System extension](https://marketplace.visualstudio.com/items?itemName=sergeyzwezdin.magic-chunks) which built on top of **Magic Chunks** core.
 
